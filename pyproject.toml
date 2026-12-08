@@ -3,7 +3,7 @@ dev = [
     "codespell>=2.4.1",
     "poethepoet>=0.36.0",
     "pyright>=1.1.403",
-    "pytest>=8.4.1",
+    "pytest>=9.0.3",
     "pytest-asyncio>=1.2.0",
     "ruff>=0.13.0",
 ]

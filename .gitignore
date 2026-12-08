@@ -227,3 +227,4 @@ __marimo__/
 *.json
 
 !.vscode/settings.json
+!/docs/security-inventory.json
